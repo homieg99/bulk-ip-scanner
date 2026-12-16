@@ -79,9 +79,13 @@ pip install pandas requests openpyxl
 
 ### 3. Run the app
 
+Open PowerShell or Command Prompt, navigate to the folder where you saved the script, and run:
+
 ```bash
 python "Bulk IPs.py"
 ```
+
+A **GUI window** will pop up — no terminal interaction needed. Just paste your IPs and click Scan.
 
 ---
 
